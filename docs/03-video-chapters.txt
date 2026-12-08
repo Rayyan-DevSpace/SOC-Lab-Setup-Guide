@@ -1,0 +1,10 @@
+00:01:01 - Chapter 01: SOC Lab Architecture
+00:10:44 - Chapter 02: pfSense Firewall Deployment
+00:25:00 - Chapter 03: Ubuntu Live Server Setup
+00:44:00 - Chapter 04: Wazuh Dashboard Setup
+00:52:30 - Chapter 05: Windnow 11 Machine Setup
+00:59:35 - Chapter 06: Snort setup over pfSense
+01:10:14 - Chapter 07: Wazuh Agent Deployment + Wazuh Dashboard Bug Fix
+01:11:29 - Part 01: Wazuh Dashboard Bug Fix
+01:22:03 - Part 02: Wazuh Agent Deployment 
+01:26:54 - Chapter 08: Verification & Attack Smulation
