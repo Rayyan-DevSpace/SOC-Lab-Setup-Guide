@@ -2,7 +2,7 @@
 
 Step-by-step documentation for a free SOC home lab built in VirtualBox. It covers a pfSense firewall with Snort IDS, a Wazuh SIEM on Ubuntu Server, and a Windows 11 endpoint, plus fixes for the errors you're likely to hit.
 
-__Video walkthrough:__ [VIDEO_URL]
+__Video walkthrough:__ [Watch Video](https://youtu.be/hhl5AvNCLvU)
 
 ## Contents
 
